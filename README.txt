@@ -10,6 +10,7 @@ WHAT IS INCLUDED
 - Algorithms, explanations, sample outputs, trace steps, recursion trees where present in the answers.
 - The 26 original uploaded C/Python program files embedded in the website and copied into source-code/.
 - PDF sample code labelled separately from original uploaded source files.
+- A separate 20-question MCQ Practice area covering the 10 additional revision topic groups and selected questions from the uploaded question bank. Select answers, submit, see your score, and review correct answers with explanations.
 - Quick revision facts, exam-writing tips, and mark-as-revised progress saved in the browser.
 - The shorter Question Bank PSLD.pdf copied into source-documents/ for reference.
 
@@ -19,7 +20,8 @@ HOW TO USE
 3. The question browser opens on the 23 MOST IMPORTANT questions. Tap All questions to browse all 41.
 4. Search by topic, CO question number, MI PDF question number, or program filename.
 5. Open any question. On small screens, tap Browse to open the question picker, choose another question, and the picker will fold away again.
-6. Open Programs or Revision from the bottom navigation on mobile.
+6. Open Programs, Revision, or MCQ Test from the bottom navigation on mobile.
+7. In MCQ Test, select one answer per question and choose Submit answers to see your score and explanations. Use Try again to restart.
 
 SOURCE INTEGRITY
 The code shown under “Your uploaded code” is embedded from the supplied files without edits. Separate examples from the answer PDF are clearly labelled. The 23 MOST IMPORTANT labels are based on the exact 23 questions in the newly uploaded Question Bank PSLD.pdf.
