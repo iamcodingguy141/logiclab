@@ -1,9 +1,0 @@
-{
-  "name": "LogicLab \u2014 PSLD Study Companion",
-  "short_name": "LogicLab",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#f4f6fb",
-  "theme_color": "#10162b",
-  "icons": []
-}
